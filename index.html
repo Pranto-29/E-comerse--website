@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deshi Deals</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5/dist/full.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-gray-50">
+
+<!-- Header -->
+<header class="shadow py-3">
+  <div class="flex justify-center items-center gap-3">
+    <img src="assets/logo.png" alt="Logo" class="w-12">
+    <div>
+      <h2 class="text-pink-500 text-xl">Deshi <span class="font-bold">Deals</span></h2>
+      <p class="text-sm text-gray-500">Cheap Price, Best Quality</p>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<div class="bg-[#F6DDEA] text-center mt-8 md:mt-16 p-4 md:p-6 rounded-lg">
+  <h2 class="font-bold text-black text-2xl md:text-4xl mt-2 md:mt-4">
+    Purchase TK 200 or above & get
+  </h2>
+  <p class="font-bold text-xl md:text-2xl mt-2"><span class="text-red-500">20% off</span> Discount</p>
+  <button class="btn btn-active btn-primary mt-4 px-4 py-2 md:px-6 md:py-3">Shop Now</button>
+  <div class="flex justify-center mt-6">
+    <img src="assets/hero-bg.png" alt="Hero Banner" class="w-full max-w-[90%] md:max-w-[800px] h-auto rounded-lg">
+  </div>
+</div>
+
+<!-- Products + Cart -->
+<section class="w-11/12 mx-auto py-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+  <!-- Products -->
+  <section class="col-span-1 lg:col-span-9">
+    <h1 class="text-2xl font-bold text-red-500 mb-4">Products</h1>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 p-4 md:p-6">
+
+      <!-- 9 Product Cards -->
+      <!-- Repeatable Card -->
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/kitchen-1.png" alt="Cooking Pot" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Cooking Pot</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">3500 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/kitchen-2.png" alt="Cooking Pot" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Cooking Pan</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">3200 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/kitchen-3.png" alt="Cooking Pot" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Kitchen Set</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">2800 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/furniture-1.png" alt="Furniture" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Chair</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">4500 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/furniture-2.png" alt="Furniture" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Table</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">5500 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/furniture-3.png" alt="Furniture" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Sofa</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">8000 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/sports-1.png" alt="Sports" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Football</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">2200 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/sports-2.png" alt="Sports" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Basketball</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">2500 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+       <div class="card bg-white shadow-lg rounded-2xl flex flex-col items-center transition transform hover:-translate-y-2 hover:shadow-2xl">
+        <figure class="bg-blue-200 w-full flex justify-center items-center rounded-xl p-4">
+          <img src="assets/sports-3.png" alt="Sports" class="w-24 h-24 sm:w-32 sm:h-32 md:w-36 md:h-36 object-contain">
+        </figure>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-lg sm:text-xl font-bold product-title">Basketball</h2>
+          <div class="flex justify-center items-center space-x-1 text-yellow-500 text-sm sm:text-lg">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <p class="product-price text-base sm:text-lg font-semibold text-gray-700 mt-2">2500 Tk</p>
+          <div class="card-actions mt-4 w-full">
+            <button class="btn add-to-cart bg-pink-500 hover:bg-pink-600 text-white w-full p-2 rounded-lg">
+              Add to Cart
+            </button>
+          </div>
+        </div>
+      </div>
+      
+
+    </div>
+  </section>
+
+  <!-- Cart / Sidebar -->
+  <aside class="col-span-1 lg:col-span-3 space-y-6 mt-8 lg:mt-0">
+    <div class="bg-white p-5 rounded shadow">
+      <h2 class="font-bold mb-3">Have a Coupon?</h2>
+      <div class="join">
+        <input class="input join-item w-full" placeholder="Email">
+        <button class="btn join-item rounded-r-xl bg-pink-500 text-white w-full rounded-lg p-2">Apply</button>
+      </div>
+    </div>
+
+    <div class="cart-box bg-pink-500 p-5 rounded shadow sticky top-20">
+      <h2 class="font-bold mb-3">Cart</h2>
+      <div class="cart-items"></div>
+      <h2 class="font-bold mt-3">Total Price: <span id="total-price">0</span> Tk</h2>
+    </div>
+  </aside>
+</section>
+
+<!-- JS for Cart -->
+<script>
+const cart = {};
+const totalPriceEl = document.getElementById("total-price");
+const cartItemsEl = document.querySelector(".cart-items");
+
+document.querySelectorAll(".add-to-cart").forEach(btn => {
+  btn.addEventListener("click", e => {
+    const card = e.target.closest(".card");
+    const title = card.querySelector(".product-title").innerText;
+    const priceText = card.querySelector(".product-price").innerText;
+    const price = parseInt(priceText.replace(/\D/g,''));
+
+    if(cart[title]) {
+      cart[title].qty += 1;
+      cart[title].total = cart[title].qty * price;
+    } else {
+      cart[title] = { price, qty:1, total: price };
+    }
+
+    updateCartUI();
+  });
+});
+
+function updateCartUI() {
+  let total = 0;
+  cartItemsEl.innerHTML = '';
+  for(const key in cart) {
+    const item = cart[key];
+    total += item.total;
+    const div = document.createElement('div');
+    div.className = "flex justify-between mb-2";
+    div.innerHTML = `<span>${key} x${item.qty}</span> <span>${item.total} Tk</span>`;
+    cartItemsEl.appendChild(div);
+  }
+  totalPriceEl.innerText = total;
+}
+</script>
+
+</body>
+</html>

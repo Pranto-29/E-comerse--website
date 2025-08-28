@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Grid</title>
+    <!-- Tailwind & DaisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4/dist/full.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+    <main class="max-w-6xl mx-auto p-6 grid grid-cols-12 gap-6">
+        
+        <!-- Products Section -->
+        <section id="products-container" class="col-span-9 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Card 1 -->
+            <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition hover:scale-105">
+                <figure><img src="assets/furniture-1.png" alt="Cooking Pot" class="w-full"></figure>
+                <div class="p-4">
+                    <h2 class="text-lg font-bold">Cooking Pot</h2>
+                    <p class="text-gray-600">Price: <span class="font-semibold">1200 Tk</span></p>
+                    <button class="btn btn-sm bg-pink-500 text-white mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition hover:scale-105">
+                <figure><img src="assets/furniture-2.png" alt="Pressure Cooker" class="w-full"></figure>
+                <div class="p-4">
+                    <h2 class="text-lg font-bold">Pressure Cooker</h2>
+                    <p class="text-gray-600">Price: <span class="font-semibold">1500 Tk</span></p>
+                    <button class="btn btn-sm bg-pink-500 text-white mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition hover:scale-105">
+                <figure><img src="images/NonstickPan.jpg" alt="Nonstick Pan" class="w-full"></figure>
+                <div class="p-4">
+                    <h2 class="text-lg font-bold">Nonstick Pan</h2>
+                    <p class="text-gray-600">Price: <span class="font-semibold">1000 Tk</span></p>
+                    <button class="btn btn-sm bg-pink-500 text-white mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition hover:scale-105">
+                <figure><img src="images/FryingPan.jpg" alt="Frying Pan" class="w-full"></figure>
+                <div class="p-4">
+                    <h2 class="text-lg font-bold">Frying Pan</h2>
+                    <p class="text-gray-600">Price: <span class="font-semibold">900 Tk</span></p>
+                    <button class="btn btn-sm bg-pink-500 text-white mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition hover:scale-105">
+                <figure><img src="images/SpiceRack.jpg" alt="Spice Rack" class="w-full"></figure>
+                <div class="p-4">
+                    <h2 class="text-lg font-bold">Spice Rack</h2>
+                    <p class="text-gray-600">Price: <span class="font-semibold">800 Tk</span></p>
+                    <button class="btn btn-sm bg-pink-500 text-white mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="bg-white shadow-md rounded-xl overflow-hidden hover:shadow-xl transition hover:scale-105">
+                <figure><img src="images/KnifeSet.jpg" alt="Knife Set" class="w-full"></figure>
+                <div class="p-4">
+                    <h2 class="text-lg font-bold">Knife Set</h2>
+                    <p class="text-gray-600">Price: <span class="font-semibold">700 Tk</span></p>
+                    <button class="btn btn-sm bg-pink-500 text-white mt-2">Add to Cart</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Cart Section -->
+        <aside class="col-span-3">
+            <div class="bg-white p-5 rounded">
+                <h2 class="font-bold mb-5">Have a Coupon?</h2>
+                <div class="join w-full">
+                    <input class="input join-item w-full" placeholder="Enter Coupon Code">
+                    <button class="btn join-item bg-pink-500 text-white">Apply</button>
+                </div>
+            </div>
+            <div class="bg-white mt-6 p-5 rounded shadow">
+                <h2 class="font-bold">Cart</h2>
+                <div id="cart-container" class="mt-4"></div>
+                <div class="mt-4">
+                    <p>Total Price: <span id="total-price">0</span> Tk</p>
+                    <p>Total Quantity: <span id="total-quantity">0</span> Items</p>
+                    <button class="btn bg-pink-500 text-white btn-wide mt-4">Make Purchase</button>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+</body>
+</html>
